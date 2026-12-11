@@ -1,4 +1,4 @@
-# Estrategia de venta digital · Precavido
+# Estrategia de venta digital · Siempre Listo
 
 Cómo se aplica lo aprendido en el Diplomado de Venta Digital a la landing.
 Todas las cifras son **por medir**: no hay líneas base todavía.
@@ -10,7 +10,7 @@ Todas las cifras son **por medir**: no hay líneas base todavía.
 | Power bank solar | Quedarse sin batería en el celular durante un apagón | Producto de entrada |
 | Radio de emergencia | No saber qué pasa cuando no hay internet ni señal | Producto de entrada |
 | Kit de supervivencia | No tener lo básico si toca salir de casa o esperar ayuda | Producto de entrada |
-| **Combo Precavido** (los 3) | Cubrir lo esencial de una vez | **Oferta principal** |
+| **Combo Siempre Listo** (los 3) | Cubrir lo esencial de una vez | **Oferta principal** |
 
 **Cliente ideal (supuesto, hay que validarlo con los chats):** jefes de hogar en
 Colombia, de 28 a 55 años, con familia, que viven en zonas con cortes de luz,
