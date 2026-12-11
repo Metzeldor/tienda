@@ -10,6 +10,13 @@ window.SIEMPRE_LISTO = {
   // Vacío = los botones avisan que el número está pendiente.
   whatsapp: "",
 
+  // Medición (PROYECTO.md §8). ID del contenedor de Google Tag Manager, ej.: "GTM-ABC1234".
+  // GA4 se configura DENTRO de GTM con su ID de medición (G-XXXXXXX).
+  // Vacío = no se carga ninguna etiqueta externa ni se muestra el aviso de cookies.
+  medicion: {
+    gtm: "",
+  },
+
   // Cobertura y tiempos de envío verificados con la transportadora / Dropi.
   envio: {
     cobertura: "Envío gratis", // ej.: "Envío a toda Colombia"

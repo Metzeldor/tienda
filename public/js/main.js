@@ -1,6 +1,6 @@
 // Landing Siempre Listo: pinta el catálogo y arma los enlaces de WhatsApp.
-// Cada clic a WhatsApp se envía a dataLayer como evento "whatsapp_click",
-// listo para marcarlo como conversión en GTM / GA4 / Google Ads (Fase 2).
+// Cada clic a WhatsApp se envía a dataLayer como evento "whatsapp_click"
+// (tracking.js carga GTM y el consentimiento; en GTM se envía a GA4 como generate_lead).
 (function () {
   const cfg = window.SIEMPRE_LISTO;
   if (!cfg) return;
