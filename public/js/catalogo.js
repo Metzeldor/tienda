@@ -14,7 +14,7 @@ window.SIEMPRE_LISTO = {
   // GA4 se configura DENTRO de GTM con su ID de medición (G-XXXXXXX).
   // Vacío = no se carga ninguna etiqueta externa ni se muestra el aviso de cookies.
   medicion: {
-    gtm: "",
+    gtm: "GTM-WQVSRXL6",
   },
 
   // Cobertura y tiempos de envío verificados con la transportadora / Dropi.
