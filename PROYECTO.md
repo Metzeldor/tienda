@@ -980,3 +980,5 @@ Después se implementa el formulario y D1.
 > **Bitácora (adición):** 2026-11-26 · Claude · Scaffold de Fase 0 creado (landing de prueba, legales borrador, `/api/health`, docs). Pendiente: crear repo, desplegar en Cloudflare Pages y verificar HTTPS/móvil.
 
 > **Bitácora (adición):** 2026-12-11 · Claude · Rediseño visual de la landing (naranja/oliva, tipografía Archivo, escena ilustrada con los 3 productos, ilustraciones por producto, franja de condiciones, guía «72 horas sin luz», desglose automático del combo). Se mantienen catálogo único, WhatsApp contra entrega y evento `whatsapp_click`. Pendiente: datos reales en `catalogo.js`, fotos reales, revisar consentimiento por cargar Google Fonts desde terceros (o alojar la fuente localmente).
+
+> **Bitácora (adición):** 2026-12-11 · Claude · Marca visible cambiada a **Siempre Listo** (commit 6904d20 en la página, legales y `catalogo.js`; README, MARKETING y DECISIONES actualizados). Precios del catálogo (34.900 / 39.900 / 49.900 / combo 99.900 COP) y «Envío gratis» cargados en el commit 6904d20: pendiente confirmar que son precios y condiciones reales antes de publicar.

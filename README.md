@@ -1,8 +1,8 @@
-# Precavido · tienda web (dropshipping Colombia · pago contra entrega)
+# Siempre Listo · tienda web (dropshipping Colombia · pago contra entrega)
 
 Documento maestro: [PROYECTO.md](PROYECTO.md). Léelo antes de modificar código.
 
-**Estado:** landing **Precavido** (3 productos + combo, pedidos por WhatsApp contra entrega) con datos pendientes en `public/js/catalogo.js`. Estrategia comercial en [docs/MARKETING.md](docs/MARKETING.md).
+**Estado:** landing **Siempre Listo** (3 productos + combo, pedidos por WhatsApp contra entrega) con datos pendientes en `public/js/catalogo.js`. Estrategia comercial en [docs/MARKETING.md](docs/MARKETING.md).
 
 ## Estructura
 - `public/` — sitio estático (directorio de publicación en Cloudflare Pages).
