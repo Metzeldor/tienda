@@ -11,4 +11,4 @@
 | 2026-12-11 | Nuevo diseño visual: naranja de rescate, verde oliva y amarillo señal; tipografía Archivo (Google Fonts) | Estilo de "equipo de campo" aprobado como diseño a implementar; reemplaza navy/naranja |
 | 2026-12-11 | Ilustraciones SVG propias de los 3 productos mientras no haya fotos reales, marcadas «Ilustración · foto real pendiente» | No mostrar imágenes que puedan confundirse con el producto real |
 | 2026-12-11 | El desglose de precios del combo solo aparece cuando los 3 precios del catálogo son números reales | No inventar precios ni ahorros (§12) |
-| 2026-12-11 | Marca visible **Siempre Listo** en lugar de Precavido (página, legales y `catalogo.js`) | Cambio de marca pedido por el usuario; el objeto `window.PRECAVIDO` y los ids internos se conservan para no romper el código |
+| 2026-12-11 | Marca visible **Siempre Listo** en lugar de Precavido (página, legales y `catalogo.js`) | Cambio de marca pedido por el usuario; el objeto de catálogo pasa a `window.SIEMPRE_LISTO` |

@@ -1,8 +1,8 @@
-// Landing Precavido: pinta el catálogo y arma los enlaces de WhatsApp.
+// Landing Siempre Listo: pinta el catálogo y arma los enlaces de WhatsApp.
 // Cada clic a WhatsApp se envía a dataLayer como evento "whatsapp_click",
 // listo para marcarlo como conversión en GTM / GA4 / Google Ads (Fase 2).
 (function () {
-  const cfg = window.PRECAVIDO;
+  const cfg = window.SIEMPRE_LISTO;
   if (!cfg) return;
 
   window.dataLayer = window.dataLayer || [];

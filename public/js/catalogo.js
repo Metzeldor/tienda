@@ -3,7 +3,7 @@
 // No inventes especificaciones, precios ni descuentos: la página muestra
 // "Precio por confirmar" mientras precio sea null.
 
-window.PRECAVIDO = {
+window.SIEMPRE_LISTO = {
   marca: "Siempre Listo",
 
   // Número de WhatsApp con indicativo y sin espacios ni "+", ej.: "573001234567".
