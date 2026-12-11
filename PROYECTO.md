@@ -922,6 +922,18 @@ pedido entregado y establecer un límite de pérdida publicitaria.
                                       tracking,         
                                       privacidad, Dropi 
                                       y roadmap         
+
+  2026-12-11        Claude            Landing con       Faltan datos
+                                      marca Precavido:  reales en
+                                      3 productos       catalogo.js;
+                                      (power bank       desplegar
+                                      solar, radio,     
+                                      kit) y combo;     
+                                      venta por         
+                                      WhatsApp contra   
+                                      entrega; evento   
+                                      whatsapp_click;   
+                                      docs/MARKETING.md 
   -----------------------------------------------------------------------
 
 ------------------------------------------------------------------------
