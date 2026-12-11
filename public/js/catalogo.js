@@ -4,7 +4,7 @@
 // "Precio por confirmar" mientras precio sea null.
 
 window.PRECAVIDO = {
-  marca: "Precavido",
+  marca: "Siempre Listo",
 
   // Número de WhatsApp con indicativo y sin espacios ni "+", ej.: "573001234567".
   // Vacío = los botones avisan que el número está pendiente.
@@ -12,7 +12,7 @@ window.PRECAVIDO = {
 
   // Cobertura y tiempos de envío verificados con la transportadora / Dropi.
   envio: {
-    cobertura: null, // ej.: "Envío a toda Colombia"
+    cobertura: "Envío gratis", // ej.: "Envío a toda Colombia"
     tiempo: null,    // ej.: "2 a 5 días hábiles en ciudades principales"
   },
 
@@ -26,7 +26,7 @@ window.PRECAVIDO = {
       gancho: "Tu celular con carga aunque se vaya la luz.",
       paraQuien: "Para mantenerte comunicado durante un apagón, un viaje o una emergencia.",
       icono: "bateria",
-      precio: null, // COP, número entero, ej.: 119900
+      precio: 34900, // COP, número entero, ej.: 119900
       specs: [
         "Capacidad: PENDIENTE mAh",
         "Panel solar integrado (carga de respaldo)",
@@ -41,7 +41,7 @@ window.PRECAVIDO = {
       gancho: "Información oficial cuando no hay internet ni señal.",
       paraQuien: "Para escuchar las noticias y los avisos de las autoridades cuando fallan la luz y los datos.",
       icono: "radio",
-      precio: null,
+      precio: 39900,
       specs: [
         "Bandas: PENDIENTE (AM/FM)",
         "Fuentes de energía: PENDIENTE (manivela, solar, pilas)",
@@ -56,7 +56,7 @@ window.PRECAVIDO = {
       gancho: "Lo básico para las primeras horas, en una sola maleta.",
       paraQuien: "Para tener a la mano lo necesario si toca salir de casa o esperar ayuda.",
       icono: "kit",
-      precio: null,
+      precio: 49900,
       specs: [
         "Contenido: PENDIENTE (lista exacta del proveedor)",
         "Número de piezas: PENDIENTE",
@@ -69,8 +69,8 @@ window.PRECAVIDO = {
   // Combo de los 3 productos (oferta principal de la escalera de valor).
   // Solo publica un precio de combo si es real y está verificado.
   combo: {
-    nombre: "Combo Precavido",
+    nombre: "Combo Siempre Listo",
     descripcion: "Energía, información y lo básico de supervivencia: los tres productos juntos.",
-    precio: null,
+    precio: 99900,
   },
 };
