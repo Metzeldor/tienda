@@ -1,8 +1,8 @@
-# Tienda web (dropshipping Colombia · pago contra entrega)
+# Precavido · tienda web (dropshipping Colombia · pago contra entrega)
 
 Documento maestro: [PROYECTO.md](PROYECTO.md). Léelo antes de modificar código.
 
-**Estado:** Fase 0 (landing estática + `/api/health`). Pedidos, tracking, IA y Dropi vienen en fases posteriores.
+**Estado:** landing **Precavido** (3 productos + combo, pedidos por WhatsApp contra entrega) con datos pendientes en `public/js/catalogo.js`. Estrategia comercial en [docs/MARKETING.md](docs/MARKETING.md).
 
 ## Estructura
 - `public/` — sitio estático (directorio de publicación en Cloudflare Pages).
