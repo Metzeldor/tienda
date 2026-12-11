@@ -8,3 +8,6 @@
 | 2026-12-11 | Catálogo en `public/js/catalogo.js` como fuente única; campos sin verificar quedan en `null`/PENDIENTE | No inventar precios ni especificaciones (§12) |
 | 2026-12-11 | Cierre por WhatsApp con pago contra entrega antes que el formulario D1 | Publicar rápido y medir; el formulario sigue en la Fase 1 |
 | 2026-12-11 | Evento `whatsapp_click` en `dataLayer` | Medir el clic a WhatsApp como conversión (Fase 2) |
+| 2026-12-11 | Nuevo diseño visual: naranja de rescate, verde oliva y amarillo señal; tipografía Archivo (Google Fonts) | Estilo de "equipo de campo" aprobado como diseño a implementar; reemplaza navy/naranja |
+| 2026-12-11 | Ilustraciones SVG propias de los 3 productos mientras no haya fotos reales, marcadas «Ilustración · foto real pendiente» | No mostrar imágenes que puedan confundirse con el producto real |
+| 2026-12-11 | El desglose de precios del combo solo aparece cuando los 3 precios del catálogo son números reales | No inventar precios ni ahorros (§12) |

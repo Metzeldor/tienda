@@ -6,15 +6,68 @@
   <title>Precavido · Power bank solar, radio de emergencia y kit de supervivencia</title>
   <meta name="description" content="Prepárate para apagones y emergencias en Colombia: power bank solar, radio de emergencia y kit de supervivencia. Pide por WhatsApp y paga al recibir.">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#14213d">
+  <meta name="theme-color" content="#ff5a1a">
   <meta property="og:title" content="Precavido · Prepárate antes de que pase">
   <meta property="og:description" content="Power bank solar, radio de emergencia y kit de supervivencia. Pide por WhatsApp y paga al recibir.">
   <meta property="og:locale" content="es_CO">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314213d'/%3E%3Cpath d='M16 6l9 4v6c0 5.5-3.8 9.5-9 11-5.2-1.5-9-5.5-9-11v-6z' fill='%23f77f00'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff5a1a'/%3E%3Cpath d='M16 6l9 4v6c0 5.5-3.8 9.5-9 11-5.2-1.5-9-5.5-9-11v-6z' fill='%2317190f'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
   <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
   <a class="skip" href="#productos">Saltar a los productos</a>
+
+  <!-- Ilustraciones de producto (se usan con <use href="#p-...">) mientras no haya fotos reales -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.1" fill="#3b3c31"/></pattern>
+      <clipPath id="kc"><rect x="28" y="46" width="144" height="126" rx="24"/></clipPath>
+      <clipPath id="bc"><rect x="56" y="20" width="88" height="164" rx="18"/></clipPath>
+      <clipPath id="rc"><rect x="26" y="74" width="148" height="104" rx="18"/></clipPath>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5a1a"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+      <radialGradient id="glow"><stop offset="0" stop-color="#ffe680"/><stop offset=".55" stop-color="#ffd23f" stop-opacity=".5"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/></radialGradient>
+    </defs>
+    <symbol id="p-kit" viewBox="0 0 200 200">
+      <path d="M70 48Q70 18 100 18T130 48" fill="none" stroke="#1c2112" stroke-width="11" stroke-linecap="round"/>
+      <rect x="28" y="46" width="144" height="126" rx="24" fill="#647a35"/>
+      <g clip-path="url(#kc)"><rect x="130" y="40" width="60" height="140" fill="#000" opacity=".2"/><rect x="20" y="150" width="170" height="30" fill="#000" opacity=".12"/></g>
+      <path d="M36 70Q36 54 52 54H120" fill="none" stroke="#a6bb6c" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+      <path d="M38 76H162" stroke="#2a3318" stroke-width="4" stroke-dasharray="5 3"/>
+      <rect x="148" y="70" width="10" height="20" rx="3" fill="#cfcfc4"/>
+      <rect x="46" y="92" width="108" height="68" rx="12" fill="#556a2b"/>
+      <path d="M46 108H154M46 124H154" stroke="#43561f" stroke-width="5"/>
+      <rect x="80" y="102" width="40" height="40" rx="7" fill="#ff5a1a"/>
+      <rect x="95" y="108" width="10" height="28" fill="#fff"/><rect x="86" y="117" width="28" height="10" fill="#fff"/>
+    </symbol>
+    <symbol id="p-bateria" viewBox="0 0 200 200">
+      <rect x="56" y="20" width="88" height="164" rx="18" fill="#2a2e24"/>
+      <g clip-path="url(#bc)"><rect x="120" y="10" width="40" height="190" fill="#000" opacity=".3"/></g>
+      <path d="M62 168V40Q62 26 76 26" fill="none" stroke="#5b6150" stroke-width="3" stroke-linecap="round"/>
+      <rect x="78" y="14" width="14" height="8" rx="2" fill="#11130d"/><rect x="100" y="14" width="22" height="8" rx="2" fill="#11130d"/>
+      <rect x="68" y="36" width="64" height="62" rx="6" fill="#1b2838"/>
+      <path d="M68 57H132M68 77H132M89 36V98M110 36V98" stroke="#46607f" stroke-width="2"/>
+      <path d="M72 42H100" stroke="#7fa0c4" stroke-width="2" opacity=".7"/>
+      <circle cx="79" cy="114" r="4" fill="#ffd23f"/><circle cx="93" cy="114" r="4" fill="#ffd23f"/><circle cx="107" cy="114" r="4" fill="#ffd23f"/><circle class="led" cx="121" cy="114" r="4" fill="#ffd23f"/>
+      <path d="M104 128L86 154H100L94 176L114 146H100Z" fill="#ff5a1a"/>
+    </symbol>
+    <symbol id="p-radio" viewBox="0 0 200 200">
+      <path d="M150 66L180 6" stroke="#a4a596" stroke-width="4" stroke-linecap="round"/><circle cx="180" cy="6" r="4" fill="#a4a596"/>
+      <rect x="36" y="50" width="128" height="28" rx="5" fill="#1b2838"/>
+      <path d="M40 64H160M68 52V76M100 52V76M132 52V76" stroke="#46607f" stroke-width="2"/>
+      <path d="M40 54H90" stroke="#7fa0c4" stroke-width="2" opacity=".7"/>
+      <rect x="10" y="104" width="20" height="40" rx="5" fill="#cfc8b2"/><rect x="8" y="110" width="6" height="28" rx="2" fill="#fff6c8"/>
+      <path d="M172 118H190V152" fill="none" stroke="#3b3c31" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="190" cy="156" r="7" fill="#ff5a1a"/>
+      <rect x="26" y="74" width="148" height="104" rx="18" fill="#ebe3ca"/>
+      <g clip-path="url(#rc)"><rect x="20" y="158" width="160" height="30" fill="#000" opacity=".14"/><rect x="152" y="70" width="30" height="120" fill="#000" opacity=".08"/></g>
+      <path d="M32 160V96Q32 80 48 80H140" fill="none" stroke="#fffaf0" stroke-width="3" stroke-linecap="round"/>
+      <rect x="40" y="92" width="66" height="66" rx="12" fill="url(#dots)"/>
+      <rect x="114" y="92" width="48" height="20" rx="4" fill="#1d211a"/>
+      <path d="M120 98V106M128 98V106M136 98V106M144 98V106M152 98V106" stroke="#6e7462" stroke-width="2"/><path d="M139 94V110" stroke="#ff5a1a" stroke-width="3"/>
+      <circle cx="138" cy="142" r="18" fill="#ff5a1a"/><circle cx="138" cy="142" r="11" fill="#d9440c"/><path d="M138 131V138" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+  </svg>
 
   <header class="site-header">
     <div class="container">
@@ -24,7 +77,8 @@
       </a>
       <nav aria-label="Principal">
         <a href="#productos">Productos</a>
-        <a href="#como-comprar">Cómo comprar</a>
+        <a href="#combo">Combo</a>
+        <a href="#72-horas">Guía 72 h</a>
         <a href="#preguntas">Preguntas</a>
       </nav>
       <a class="btn btn-sm js-wa" data-producto="general" href="#contacto">WhatsApp</a>
@@ -33,72 +87,101 @@
 
   <main>
     <!-- ATRAER · Descubrimiento: el cliente reconoce el problema -->
-    <section class="hero">
-      <div class="container">
-        <div class="hero-copy">
-          <p class="eyebrow">Apagones · temporada de lluvias · emergencias</p>
-          <h1>Cuando se va la luz, que tu familia no quede incomunicada.</h1>
+    <section class="hero" aria-labelledby="hero-t">
+      <div class="container hero-top">
+        <h1 id="hero-t">Cuando se va la luz, que tu familia no quede incomunicada</h1>
+        <div>
           <p class="lead">Energía para el celular, noticias sin internet y lo básico para las primeras horas. Tres productos para estar listo <strong>antes</strong> de que pase.</p>
           <div class="cta-row">
-            <a class="btn" href="#productos">Ver los productos</a>
-            <a class="btn btn-ghost js-wa" data-producto="general" href="#contacto">Preguntar por WhatsApp</a>
+            <a class="btn btn-dark" href="#combo">Ver el combo</a>
+            <a class="btn btn-line js-wa" data-producto="general" href="#contacto">Preguntar por WhatsApp</a>
           </div>
-          <ul class="trust" aria-label="Condiciones de compra">
-            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h13v10H3zM16 10h3l2 3v4h-5"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg><span>Pagas al recibir</span></li>
-            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-texto="cobertura">Cobertura por confirmar</span></li>
-            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l8 3.5V12c0 4.5-3.3 8-8 9-4.7-1-8-4.5-8-9V6.5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span data-texto="garantia">Garantía por confirmar</span></li>
-          </ul>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="hero-card"><span class="ico ico-bateria"></span>Energía</div>
-          <div class="hero-card"><span class="ico ico-radio"></span>Información</div>
-          <div class="hero-card"><span class="ico ico-kit"></span>Lo básico</div>
-        </div>
+      </div>
+      <div class="scene" aria-hidden="true">
+        <svg viewBox="0 0 1200 460" preserveAspectRatio="xMidYMax slice">
+          <rect width="1200" height="460" fill="url(#sky)"/>
+          <circle cx="600" cy="330" r="260" fill="url(#glow)"/>
+          <circle cx="600" cy="330" r="120" fill="#ffd23f"/>
+          <path d="M0 330L120 250L230 300L360 210L470 290L560 240L660 300L780 220L900 290L1010 230L1200 320V460H0Z" fill="#e2551b"/>
+          <path d="M0 360L150 300L300 350L430 290L600 350L760 300L900 345L1060 290L1200 340V460H0Z" fill="#8f3d17"/>
+          <path d="M0 395Q300 370 600 392T1200 388V460H0Z" fill="#2f3b24"/>
+          <path d="M0 395Q300 370 600 392T1200 388" fill="none" stroke="#56682f" stroke-width="3"/>
+          <g fill="#000" opacity=".28"><ellipse cx="390" cy="402" rx="90" ry="10"/><ellipse cx="575" cy="403" rx="58" ry="9"/><ellipse cx="770" cy="401" rx="110" ry="11"/></g>
+          <use href="#p-kit" x="280" y="206" width="220" height="220"/>
+          <use href="#p-bateria" x="470" y="202" width="210" height="210"/>
+          <use href="#p-radio" x="640" y="164" width="260" height="260"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Franja de confianza: solo condiciones reales; cobertura y garantía salen de catalogo.js -->
+    <section class="strip" aria-label="Condiciones de compra">
+      <div class="container">
+        <div><b>Pagas al recibir</b><span>En efectivo, cuando el pedido llega a tu puerta</span></div>
+        <div><b>Pedido por WhatsApp</b><span>Te respondemos y confirmamos tu dirección</span></div>
+        <div><b data-texto="cobertura">Cobertura por confirmar</b><span>Te confirmamos tu ciudad antes de despachar</span></div>
+        <div><b data-texto="garantia">Garantía por confirmar</b><span>Condiciones por WhatsApp antes de comprar</span></div>
       </div>
     </section>
 
     <!-- ATRAER · Storytelling: protagonista, problema, conflicto, solución -->
     <section class="section story" aria-labelledby="historia">
-      <div class="container narrow">
+      <div class="container">
         <h2 id="historia">Nadie planea una emergencia. Sí se puede planear cómo enfrentarla.</h2>
         <div class="story-grid">
-          <div>
-            <h3>El problema</h3>
-            <p>Un aguacero fuerte, un corte de luz que dura horas o un temblor. El celular se descarga, no hay datos y no sabes qué está pasando afuera.</p>
-          </div>
-          <div>
-            <h3>Lo que lo complica</h3>
-            <p>En ese momento ya no hay dónde comprar nada: las tiendas cierran y todos buscan lo mismo. Lo que no tengas antes, no lo vas a tener.</p>
-          </div>
-          <div>
-            <h3>La solución</h3>
-            <p>Tres cosas sencillas, guardadas en casa: algo para cargar el celular, algo para informarte y un kit con lo básico.</p>
+          <div><h3>El problema</h3><p>Un aguacero fuerte, un corte de luz que dura horas o un temblor. El celular se descarga, no hay datos y no sabes qué está pasando afuera.</p></div>
+          <div><h3>Lo que lo complica</h3><p>En ese momento ya no hay dónde comprar nada: las tiendas cierran y todos buscan lo mismo. Lo que no tengas antes, no lo vas a tener.</p></div>
+          <div><h3>La solución</h3><p>Tres cosas sencillas, guardadas en casa: algo para cargar el celular, algo para informarte y un kit con lo básico.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONVERTIR · Evaluación: comparar productos (se pintan desde catalogo.js) -->
+    <section class="section" id="productos" aria-labelledby="productos-t">
+      <div class="container">
+        <h2 id="productos-t">Elige lo que necesitas</h2>
+        <p class="section-lead">Cada producto resuelve una parte. Juntos te cubren lo esencial.</p>
+        <div id="lista-productos">
+          <noscript><p class="notice">Activa JavaScript para ver los productos, o escríbenos por WhatsApp.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- Escalera de valor: oferta principal (cierre por alternativa: un producto o el combo) -->
+    <section class="combo" id="combo" aria-labelledby="combo-t">
+      <div class="container">
+        <div class="trio" aria-hidden="true">
+          <svg viewBox="0 0 200 200"><use href="#p-kit"/></svg>
+          <svg viewBox="0 0 200 200"><use href="#p-bateria"/></svg>
+          <svg viewBox="0 0 200 200"><use href="#p-radio"/></svg>
+        </div>
+        <div>
+          <p class="kick">La opción completa</p>
+          <h2 id="combo-t" data-texto="combo-nombre">Combo Precavido</h2>
+          <p class="combo-desc" data-texto="combo-descripcion">Energía, información y lo básico de supervivencia: los tres productos juntos.</p>
+          <div class="sum" id="combo-suma"></div>
+          <div class="buy">
+            <p class="price" data-texto="combo-precio">Precio por confirmar</p>
+            <a class="btn js-wa" data-producto="combo" href="#contacto">Pedir el combo</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- CONVERTIR · Evaluación: comparar productos -->
-    <section class="section" id="productos" aria-labelledby="productos-t">
+    <!-- Uso en una emergencia: cuándo entra en juego cada producto -->
+    <section class="section" id="72-horas" aria-labelledby="guia-t">
       <div class="container">
-        <h2 id="productos-t">Elige lo que necesitas</h2>
-        <p class="section-lead">Cada producto resuelve una parte. Juntos te cubren lo esencial.</p>
-        <div class="product-grid" id="lista-productos">
-          <noscript><p class="notice">Activa JavaScript para ver los productos, o escríbenos por WhatsApp.</p></noscript>
+        <div class="sec-h">
+          <h2 id="guia-t">Así te acompañan en 72 horas sin luz</h2>
+          <p>Un apagón largo no se vive en una noche. Este es el orden en que cada producto entra en juego.</p>
         </div>
-
-        <!-- Escalera de valor: oferta principal (cierre por alternativa: un producto o el combo) -->
-        <div class="combo" id="combo" aria-labelledby="combo-t">
-          <div>
-            <p class="eyebrow">La opción completa</p>
-            <h3 id="combo-t" data-texto="combo-nombre">Combo Precavido</h3>
-            <p data-texto="combo-descripcion">Energía, información y lo básico de supervivencia: los tres productos juntos.</p>
-          </div>
-          <div class="combo-buy">
-            <p class="price" data-texto="combo-precio">Precio por confirmar</p>
-            <a class="btn js-wa" data-producto="combo" href="#contacto">Pedir el combo</a>
-          </div>
-        </div>
+        <ol class="tl">
+          <li><span class="h">Hora 0</span><span class="who">Radio</span><p>Se va la luz. Enciendes la radio para saber qué pasa y qué dicen las autoridades, sin gastar la batería del celular.</p></li>
+          <li><span class="h">Hora 1</span><span class="who">Kit</span><p>Sacas el kit: lo básico queda a la mano y en un solo lugar, por si toca salir de casa.</p></li>
+          <li><span class="h">Hora 8</span><span class="who">Power bank</span><p>El celular baja de batería. Lo cargas con el power bank y sigues comunicado con tu familia.</p></li>
+          <li><span class="h">Día 2 y 3</span><span class="who">Panel solar</span><p>De día dejas el power bank al sol como carga de respaldo mientras vuelve la luz.</p></li>
+        </ol>
       </div>
     </section>
 
@@ -115,52 +198,59 @@
     </section>
 
     <!-- CONVERTIR · Objeciones -->
-    <section class="section" id="preguntas" aria-labelledby="faq">
-      <div class="container narrow">
+    <section class="section faq" id="preguntas" aria-labelledby="faq">
+      <div class="container">
         <h2 id="faq">Preguntas frecuentes</h2>
-        <details>
-          <summary>¿Cómo funciona el pago contra entrega?</summary>
-          <p>Haces el pedido por WhatsApp y pagas en efectivo cuando la transportadora te entrega el producto. No te pedimos pagos por adelantado.</p>
-        </details>
-        <details>
-          <summary>¿A dónde envían y cuánto tarda?</summary>
-          <p data-texto="envio-faq">Te confirmamos cobertura y tiempo de entrega para tu ciudad por WhatsApp antes de despachar.</p>
-        </details>
-        <details>
-          <summary>¿Tienen garantía?</summary>
-          <p data-texto="garantia-faq">Te confirmamos las condiciones de garantía por WhatsApp antes de tu compra. Consulta también la política de <a href="/legal/cambios-devoluciones.html">cambios y devoluciones</a>.</p>
-        </details>
-        <details>
-          <summary>¿Qué compro primero si no puedo llevar los tres?</summary>
-          <p>Depende de lo que más te preocupa. Si es quedarte sin batería en el celular, el power bank solar. Si es no saber qué pasa cuando no hay internet, la radio. Si es tener que salir de casa de afán, el kit. Escríbenos y te ayudamos a elegir.</p>
-        </details>
-        <details>
-          <summary>¿Puedo ver el producto antes de pagar?</summary>
-          <p>Antes de despachar te enviamos por WhatsApp fotos reales y las especificaciones del producto, para que sepas exactamente qué vas a recibir.</p>
-        </details>
+        <div>
+          <details open>
+            <summary>¿Cómo funciona el pago contra entrega?</summary>
+            <p>Haces el pedido por WhatsApp y pagas en efectivo cuando la transportadora te entrega el producto. No te pedimos pagos por adelantado.</p>
+          </details>
+          <details>
+            <summary>¿A dónde envían y cuánto tarda?</summary>
+            <p data-texto="envio-faq">Te confirmamos cobertura y tiempo de entrega para tu ciudad por WhatsApp antes de despachar.</p>
+          </details>
+          <details>
+            <summary>¿Tienen garantía?</summary>
+            <p data-texto="garantia-faq">Te confirmamos las condiciones de garantía por WhatsApp antes de tu compra. Consulta también la política de <a href="/legal/cambios-devoluciones.html">cambios y devoluciones</a>.</p>
+          </details>
+          <details>
+            <summary>¿Qué compro primero si no puedo llevar los tres?</summary>
+            <p>Depende de lo que más te preocupa. Si es quedarte sin batería en el celular, el power bank solar. Si es no saber qué pasa cuando no hay internet, la radio. Si es tener que salir de casa de afán, el kit. Escríbenos y te ayudamos a elegir.</p>
+          </details>
+          <details>
+            <summary>¿Puedo ver el producto antes de pagar?</summary>
+            <p>Antes de despachar te enviamos por WhatsApp fotos reales y las especificaciones del producto, para que sepas exactamente qué vas a recibir.</p>
+          </details>
+        </div>
       </div>
     </section>
 
     <!-- Cierre: resumen y pregunta final -->
-    <section class="section final" id="contacto" aria-labelledby="final-t">
-      <div class="container narrow center">
-        <h2 id="final-t">La mejor emergencia es la que te encuentra preparado.</h2>
-        <p>Escríbenos, resolvemos tus dudas y te lo llevamos a la casa. Pagas al recibir.</p>
-        <a class="btn btn-lg js-wa" data-producto="general" href="#contacto">Hablar por WhatsApp</a>
-        <p class="wa-pendiente" hidden>El número de WhatsApp aún no está configurado.</p>
+    <section class="final" id="contacto" aria-labelledby="final-t">
+      <div class="container">
+        <div>
+          <h2 id="final-t">La mejor emergencia es la que te encuentra preparado</h2>
+          <p>Escríbenos, resolvemos tus dudas y te lo llevamos a la casa. Pagas al recibir.</p>
+        </div>
+        <div>
+          <a class="btn btn-dark btn-lg js-wa" data-producto="general" href="#contacto">Hablar por WhatsApp</a>
+          <p class="wa-pendiente" hidden>El número de WhatsApp aún no está configurado.</p>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
+      <div><b>Precavido</b>Preparación para apagones y emergencias en Colombia.</div>
       <nav aria-label="Información legal">
         <a href="/legal/privacidad.html">Privacidad</a>
         <a href="/legal/terminos.html">Términos y condiciones</a>
         <a href="/legal/cambios-devoluciones.html">Cambios y devoluciones</a>
         <a href="/legal/contacto.html">Contacto</a>
       </nav>
-      <p>Precavido · [Razón social / nombre del vendedor y datos de contacto: pendientes]</p>
+      <p class="legal-id">Precavido · [Razón social / nombre del vendedor y datos de contacto: pendientes]</p>
     </div>
   </footer>
 

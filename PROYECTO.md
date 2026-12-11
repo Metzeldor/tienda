@@ -978,3 +978,5 @@ Después se implementa el formulario y D1.
 **Fin del documento maestro v2.0.**
 
 > **Bitácora (adición):** 2026-11-26 · Claude · Scaffold de Fase 0 creado (landing de prueba, legales borrador, `/api/health`, docs). Pendiente: crear repo, desplegar en Cloudflare Pages y verificar HTTPS/móvil.
+
+> **Bitácora (adición):** 2026-12-11 · Claude · Rediseño visual de la landing (naranja/oliva, tipografía Archivo, escena ilustrada con los 3 productos, ilustraciones por producto, franja de condiciones, guía «72 horas sin luz», desglose automático del combo). Se mantienen catálogo único, WhatsApp contra entrega y evento `whatsapp_click`. Pendiente: datos reales en `catalogo.js`, fotos reales, revisar consentimiento por cargar Google Fonts desde terceros (o alojar la fuente localmente).

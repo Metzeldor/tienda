@@ -7,11 +7,8 @@
 
   window.dataLayer = window.dataLayer || [];
 
-  const ICONOS = {
-    bateria: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="8" width="24" height="34" rx="4"/><path d="M20 4h8"/><path d="M26 16l-6 9h8l-6 9"/></svg>',
-    radio: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="16" width="36" height="24" rx="4"/><path d="M14 16L34 6"/><circle cx="17" cy="28" r="5"/><path d="M28 24h8M28 28h8M28 32h8"/></svg>',
-    kit: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="14" width="36" height="26" rx="4"/><path d="M18 14v-4a2 2 0 012-2h8a2 2 0 012 2v4"/><path d="M24 21v12M18 27h12"/></svg>',
-  };
+  // Ilustraciones definidas como <symbol id="p-..."> en index.html; se usan mientras no haya foto real.
+  const ILUSTRACION = { bateria: "p-bateria", radio: "p-radio", kit: "p-kit" };
 
   const pesos = new Intl.NumberFormat("es-CO", { style: "currency", currency: "COP", maximumFractionDigits: 0 });
   const precioTexto = (p) => (typeof p === "number" ? pesos.format(p) : "Precio por confirmar");
@@ -24,8 +21,8 @@
       <article class="product" id="producto-${esc(p.id)}">
         <div class="product-media">
           ${p.imagen
-            ? `<img src="${esc(p.imagen)}" alt="${esc(p.nombre)}" loading="lazy" width="480" height="360">`
-            : `<div class="product-icon">${ICONOS[p.icono] || ""}<span>Foto real pendiente</span></div>`}
+            ? `<img src="${esc(p.imagen)}" alt="${esc(p.nombre)}" loading="lazy" width="480" height="480">`
+            : `<svg viewBox="0 0 200 200" aria-hidden="true"><use href="#${ILUSTRACION[p.icono] || "p-kit"}"/></svg><span class="tag">Ilustración · foto real pendiente</span>`}
         </div>
         <div class="product-body">
           <h3>${esc(p.nombre)}</h3>
@@ -34,10 +31,25 @@
           <ul class="specs">
             ${p.specs.map((s) => `<li${/PENDIENTE/.test(s) ? ' class="pendiente"' : ""}>${esc(s)}</li>`).join("")}
           </ul>
-          <p class="price">${precioTexto(p.precio)}</p>
-          <a class="btn btn-block js-wa" data-producto="${esc(p.id)}" href="#contacto">Pedir por WhatsApp</a>
+          <div class="buy">
+            <p class="price">${precioTexto(p.precio)}</p>
+            <a class="btn js-wa" data-producto="${esc(p.id)}" href="#contacto">Pedir por WhatsApp</a>
+          </div>
         </div>
       </article>`).join(""));
+  }
+
+  // --- Desglose del combo: solo si todos los precios son reales (números) ---
+  const suma = document.getElementById("combo-suma");
+  const precios = cfg.productos.map((p) => p.precio);
+  if (suma && precios.every((v) => typeof v === "number")) {
+    const separado = precios.reduce((a, v) => a + v, 0);
+    const filas = cfg.productos.map((p) => [p.nombre, precioTexto(p.precio)]);
+    filas.push(["Comprados por separado", pesos.format(separado)]);
+    if (cfg.combo && typeof cfg.combo.precio === "number" && cfg.combo.precio < separado) {
+      filas.push(["Ahorras con el combo", pesos.format(separado - cfg.combo.precio)]);
+    }
+    suma.innerHTML = filas.map(([a, b]) => `<div><span>${esc(a)}</span><span>${esc(b)}</span></div>`).join("");
   }
 
   // --- Textos que dependen de datos verificados ---
