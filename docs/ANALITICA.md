@@ -77,6 +77,12 @@ Por qué GTM y no el código de GA4 directo: lo pide el documento maestro (PROYE
 7. **Consentimiento:** en Administrar → Configuración del contenedor, activa **Habilitar resumen de consentimiento**. Las dos etiquetas de Google ya respetan Consent Mode; no agregues requisitos extra.
 8. Aún **no publiques**: primero prueba (sección 5).
 
+**Atajo: importar el contenedor ya armado.** El archivo `docs/gtm/contenedor-siempre-listo.json` trae las 2 etiquetas, el activador y las variables de los pasos 3 a 6.
+1. En GTM: Administrar → **Importar contenedor** → elige el archivo.
+2. Espacio de trabajo: *Existente*. Opción: **Combinar** → *Cambiar nombre de los elementos en conflicto*.
+3. Abre Variables → **GA4 ID** y cambia `G-XXXXXXXXXX` por tu ID de medición real.
+4. Si la importación da error, haz los pasos a mano: el resultado es el mismo.
+
 > Importante: un clic en WhatsApp **no es una venta**. Es un *lead*. La venta (`purchase`) solo se marcará cuando exista un pedido confirmado (PROYECTO.md §8.2).
 
 ---
