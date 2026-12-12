@@ -24,7 +24,7 @@ window.SIEMPRE_LISTO = {
   },
 
   // Garantía real que ofrece el proveedor.
-  garantia: null, // ej.: "3 meses por defectos de fábrica"
+  garantia: "3 meses por defectos de fábrica",
 
   productos: [
     {
