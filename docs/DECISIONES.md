@@ -15,3 +15,6 @@
 | 2026-12-11 | Medición con GTM cargado desde `tracking.js` y GA4 configurado dentro de GTM; ID en `catalogo.js` (`medicion.gtm`), vacío = no carga nada | Una sola puerta hacia etiquetas externas (§8.1), sin duplicar gtag; Meta Pixel y Google Ads se agregarán en GTM |
 | 2026-12-11 | Consent Mode v2 con todo en `denied` por defecto y aviso «Aceptar / Rechazar» para analítica; publicidad siempre `denied` mientras no haya anuncios | Separar consentimiento de medición (§8.5, Ley 1581) |
 | 2026-12-11 | `whatsapp_click` se envía a GA4 como `generate_lead` (evento clave), no como `purchase` | Un clic a WhatsApp es un lead, no una venta (§8.2) |
+| 2026-12-12 | Asistente de la página con Nemotron 3 Ultra de NVIDIA (`integrate.api.nvidia.com`, compatible con OpenAI) desde el Worker `tienda`, sin n8n | Pedido del usuario: algo directo en Cloudflare; el proveedor queda detrás de `src/server/ai-provider.js` (§7.2) |
+| 2026-12-12 | El prompt del asistente se arma con `public/js/catalogo.js` leído en el servidor (sin copiar datos) | Catálogo como fuente única (§12.8); los campos PENDIENTE se derivan a WhatsApp |
+| 2026-12-12 | La lógica del asistente (`responder`) no depende del canal | Reutilizarla después en WhatsApp sin rehacerla |

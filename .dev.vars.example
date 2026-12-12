@@ -1,5 +1,10 @@
 # Copia este archivo a .dev.vars (NO se sube a Git) y completa los valores.
-# En producción, define los secretos en Cloudflare Pages > Settings > Variables and Secrets.
-# Fase 0 no necesita ninguno todavía.
+# En producción, define los secretos en Cloudflare > Workers & Pages > tienda > Settings > Variables and Secrets.
+# El chat del asistente necesita NVIDIA_API_KEY; lo demás es opcional.
+# Chat del asistente (/api/chat). La llave de NVIDIA va SOLO aquí (local) o como secreto del Worker.
+NVIDIA_API_KEY=
+# Opcionales:
+# AI_PROVIDER=nvidia
+# NVIDIA_MODEL=nvidia/nemotron-3-ultra-550b-a55b
 # GEMINI_API_KEY=
 # META_CAPI_TOKEN=
