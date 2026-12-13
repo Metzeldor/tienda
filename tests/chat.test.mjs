@@ -96,3 +96,12 @@ test("el prompt no afirma lo que el catálogo tiene pendiente", () => {
   assert.match(prompt, /3 meses por defectos de fábrica/);
   assert.doesNotMatch(prompt, /Capacidad: PENDIENTE mAh/);
 });
+
+test("estado: sin llave no llama a NVIDIA y no expone nada", async () => {
+  const { onRequestGet } = await import("../functions/api/estado.js");
+  const res = await onRequestGet({ env: {} });
+  const datos = await res.json();
+  assert.equal(datos.llave, false);
+  assert.equal(datos.prueba, null);
+  assert.equal(llamadas.length, 0);
+});
