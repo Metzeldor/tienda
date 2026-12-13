@@ -77,7 +77,7 @@ export async function onRequestPost({ request, env }) {
     return responderJson({ respuesta: respuesta.slice(0, LIMITES.caracteresRespuesta), version: VERSION_PROMPT });
   } catch (e) {
     const codigo = e instanceof ErrorProveedor ? e.codigo : "interno";
-    console.error(JSON.stringify({ id, ruta: "/api/chat", error: codigo, detalle: e.message }));
+    console.error(JSON.stringify({ id, ruta: "/api/chat", error: codigo, estado: e.estado ?? null, detalle: e.message }));
     return responderJson({ error: "no_disponible", respuesta: mensajeAmable(catalogo, "caido") }, 503);
   }
 }

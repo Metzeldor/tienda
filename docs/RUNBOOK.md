@@ -31,3 +31,5 @@ Sin la llave, o si NVIDIA falla, el chat contesta con un mensaje amable que llev
 Límite de frecuencia: por defecto 8 mensajes por minuto por IP, contados en memoria (aproximado). Para un límite global, agrega un binding de Rate Limiting llamado `CHAT_RATE_LIMIT` en `wrangler.jsonc`; el código lo usa si existe.
 
 Probar en local: copia `.dev.vars.example` a `.dev.vars`, pon tu llave y corre `npx wrangler dev`. Pruebas: `node --test tests/*.test.mjs`.
+
+Diagnóstico temporal: `https://siemprelisto.store/api/estado` dice si el Worker ve la llave, qué responde NVIDIA a una prueba mínima y qué modelos Nemotron ofrece tu cuenta. No muestra la llave. Bórralo (`functions/api/estado.js` y su ruta en `src/worker.js`) cuando el chat funcione.

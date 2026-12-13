@@ -3,14 +3,16 @@
 // el widget y /api/chat no cambian.
 
 export class ErrorProveedor extends Error {
-  constructor(codigo, mensaje) {
+  constructor(codigo, mensaje, estado = null) {
     super(mensaje);
     this.codigo = codigo; // "sin_llave" | "proveedor" | "tiempo" | "vacio"
+    this.estado = estado; // código HTTP de NVIDIA, si lo hubo
   }
 }
 
 const NVIDIA_URL = "https://integrate.api.nvidia.com/v1/chat/completions";
-const NVIDIA_MODELO = "nvidia/nemotron-3-ultra-550b-a55b";
+export const NVIDIA_MODELOS_URL = "https://integrate.api.nvidia.com/v1/models";
+export const NVIDIA_MODELO = "nvidia/nemotron-3-ultra-550b-a55b";
 const TIEMPO_MAX_MS = 25000;
 
 // mensajes: [{ role: "system" | "user" | "assistant", content }]
@@ -46,7 +48,7 @@ async function nvidia({ env, mensajes, maxTokens }) {
 
   if (res.status !== 200) {
     // 202 = la respuesta sigue en cola; para un chat la tratamos como fallo.
-    throw new ErrorProveedor("proveedor", `NVIDIA respondió ${res.status}`);
+    throw new ErrorProveedor("proveedor", `NVIDIA respondió ${res.status}`, res.status);
   }
   const datos = await res.json().catch(() => null);
   let texto = datos?.choices?.[0]?.message?.content;
