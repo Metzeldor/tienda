@@ -22,14 +22,14 @@
         <div class="product-media">
           ${p.imagen
             ? `<img src="${esc(p.imagen)}" alt="${esc(p.nombre)}" loading="lazy" width="480" height="480">`
-            : `<svg viewBox="0 0 200 200" aria-hidden="true"><use href="#${ILUSTRACION[p.icono] || "p-kit"}"/></svg><span class="tag">Ilustración · foto real pendiente</span>`}
+            : `<svg viewBox="0 0 200 200" aria-hidden="true"><use href="#${ILUSTRACION[p.icono] || "p-kit"}"/></svg><span class="tag">Ilustración de referencia</span>`}
         </div>
         <div class="product-body">
           <h3>${esc(p.nombre)}</h3>
           <p class="gancho">${esc(p.gancho)}</p>
           <p class="para-quien">${esc(p.paraQuien)}</p>
           <ul class="specs">
-            ${p.specs.map((s) => `<li${/PENDIENTE/.test(s) ? ' class="pendiente"' : ""}>${esc(s)}</li>`).join("")}
+            ${p.specs.filter((s) => !/PENDIENTE/.test(s)).map((s) => `<li>${esc(s)}</li>`).join("")}
           </ul>
           <div class="buy">
             <p class="price">${precioTexto(p.precio)}</p>
