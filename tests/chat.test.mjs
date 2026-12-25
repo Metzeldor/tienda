@@ -37,7 +37,7 @@ test("responde con el texto del modelo y manda prompt + historial a NVIDIA", asy
   const body = JSON.parse(llamadas[0].init.body);
   assert.equal(body.model, "nvidia/nemotron-3-ultra-550b-a55b");
   assert.equal(body.messages[0].role, "system");
-  assert.match(body.messages[0].content, /\$\s?99\.900/);
+  assert.match(body.messages[0].content, /\$\s?288\.900/);
   assert.deepEqual(body.messages.at(-1), { role: "user", content: "¿Cuánto vale el combo?" });
 });
 
