@@ -33,7 +33,7 @@ window.SIEMPRE_LISTO = {
       gancho: "Tu celular con carga aunque se vaya la luz.",
       paraQuien: "Para mantenerte comunicado durante un apagón, un viaje o una emergencia.",
       icono: "bateria",
-      precio: 34900, // COP, número entero, ej.: 119900
+      precio: 156900, // COP, número entero, ej.: 119900
       specs: [
         "Capacidad: PENDIENTE mAh",
         "Panel solar integrado (carga de respaldo)",
@@ -48,7 +48,7 @@ window.SIEMPRE_LISTO = {
       gancho: "Información oficial cuando no hay internet ni señal.",
       paraQuien: "Para escuchar las noticias y los avisos de las autoridades cuando fallan la luz y los datos.",
       icono: "radio",
-      precio: 39900,
+      precio: 83900,
       specs: [
         "Bandas: PENDIENTE (AM/FM)",
         "Fuentes de energía: PENDIENTE (manivela, solar, pilas)",
@@ -63,7 +63,7 @@ window.SIEMPRE_LISTO = {
       gancho: "Lo básico para las primeras horas, en una sola maleta.",
       paraQuien: "Para tener a la mano lo necesario si toca salir de casa o esperar ayuda.",
       icono: "kit",
-      precio: 49900,
+      precio: 86900,
       specs: [
         "Contenido: PENDIENTE (lista exacta del proveedor)",
         "Número de piezas: PENDIENTE",
@@ -78,6 +78,6 @@ window.SIEMPRE_LISTO = {
   combo: {
     nombre: "Combo Siempre Listo",
     descripcion: "Energía, información y lo básico de supervivencia: los tres productos juntos.",
-    precio: 99900,
+    precio: 288900,
   },
 };
